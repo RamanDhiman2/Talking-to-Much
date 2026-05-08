@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Viewer | Talking To Much</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="viewer-page">
+
+    <div class="viewer-toolbar">
+        <div class="d-flex align-items-center">
+            <a href="debate.html" class="text-secondary me-3"><i class="fa-solid fa-xmark fs-5"></i></a>
+            <i class="fa-solid fa-file-pdf text-danger me-2"></i>
+            <h1 class="doc-title" style="font-family: 'Playfair Display', serif;">Stanford_AI_Scaling_Laws_2026.pdf</h1>
+            <span class="badge-verified"><i class="fa-solid fa-shield-check me-1"></i> Fact-Checked</span>
+        </div>
+        <div>
+            <button class="toolbar-btn me-2"><i class="fa-solid fa-magnifying-glass-minus"></i></button>
+            <button class="toolbar-btn me-3"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+            <button class="btn btn-dark btn-sm fw-bold rounded-0 px-3"><i class="fa-solid fa-download me-1"></i> Download</button>
+        </div>
+    </div>
+
+    <div class="viewer-main">
+        <div class="doc-canvas">
+            <div class="mock-page">
+                <h2>Scaling Laws for Neural Language Models</h2>
+                <p><strong>Abstract:</strong> We study empirical scaling laws for language model performance on the cross-entropy loss. The loss scales as a power-law with model size, dataset size, and the amount of compute used for training, with some trends spanning more than seven orders of magnitude...</p>
+            </div>
+        </div>
+
+        <div class="context-sidebar">
+            <h6 class="text-secondary text-uppercase mb-3" style="font-size: 0.75rem; letter-spacing: 0.05em;">Linked Debate</h6>
+            <a href="debate.html" class="bg-white border border-light-subtle p-3 rounded mb-auto text-decoration-none">
+                <h6 class="fs-6 text-dark mb-2">The AI ceiling is approaching faster than Moore's Law.</h6>
+                <p class="text-secondary small m-0">Uploaded by <span class="text-dark">@SystemArchitect</span></p>
+                <span class="btn btn-sm btn-outline-secondary rounded-0 mt-3">View Thread &rarr;</span>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>

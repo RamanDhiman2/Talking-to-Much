@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debate Thread | Talking To Much</title>
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Premium Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="debate-page">
+
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">TALKING TO MUCH.</a>
+            <button class="navbar-toggler navbar-light border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav mx-auto gap-4">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Feed</a></li>
+                    <li class="nav-item"><a class="nav-link" href="explore.html">Explore</a></li>
+                    <li class="nav-item"><a class="nav-link" href="live-room.html">Live</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-4 ms-lg-auto mt-3 mt-lg-0">
+                    <a href="upload.html" class="btn-premium text-decoration-none">Create Thread</a>
+                    <a href="notifications.html" class="text-secondary text-decoration-none position-relative">
+                        <i class="fa-solid fa-bell fs-5"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle p-1 bg-dark border border-light rounded-circle" style="display: none;"></span>
+                    </a>
+                    <a href="profile.html" class="text-secondary text-decoration-none">
+                        <i class="fa-solid fa-user fs-5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="page-wrapper container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 col-md-10">
+                
+                <div class="reveal active">
+                    <div class="d-flex gap-2 mb-4">
+                        <span class="tag">Technology</span>
+                        <span class="tag border-dark text-dark"><i class="fa-solid fa-shield-check me-1"></i> Fact Checked</span>
+                    </div>
+                    
+                    <h1 class="debate-title text-dark">The AI ceiling is approaching faster than Moore's Law. Data proves it.</h1>
+                    
+                    <div class="author-meta d-flex justify-content-between align-items-center">
+                        <div>
+                            <a href="profile.html" class="fw-bold text-dark text-decoration-none">@SystemArchitect</a> • Posted 2 hours ago
+                        </div>
+                        <div class="d-flex gap-3">
+                            <span><i class="fa-solid fa-eye me-1"></i> 12.4k</span>
+                            <span><i class="fa-solid fa-share-nodes me-1"></i> Share</span>
+                        </div>
+                    </div>
+
+                    <div class="content-body text-dark fs-5 lh-base" style="--bs-text-opacity: .8;">
+                        <p>We keep assuming that Large Language Models will scale infinitely just by throwing more compute and data at them. However, looking at the recent benchmark scaling laws, we are hitting diminishing returns.</p>
+                        <p>The cost of compute is growing exponentially, while the performance gain is flattening. I've attached the latest Stanford research paper below as context. Read the parameters on page 14 before arguing.</p>
+                    </div>
+
+                    <div class="proof-box">
+                        <div class="d-flex align-items-center gap-4">
+                            <i class="fa-solid fa-file-pdf proof-icon"></i>
+                            <div>
+                                <h5 class="text-dark mb-1">Stanford_AI_Scaling_Laws_2026.pdf</h5>
+                                <p class="text-secondary small mb-0">PDF Document • 2.4 MB • Uploaded by Author</p>
+                            </div>
+                        </div>
+                        <a href="viewer.html" class="btn btn-outline-dark btn-sm px-4 py-2 rounded-0 text-decoration-none">View Context</a>
+                    </div>
+
+                    <div class="d-flex align-items-center gap-3 pb-4 border-bottom border-secondary mb-5">
+                        <button class="vote-btn up fs-4" style="background: none; border: none; color: var(--text-secondary);"><i class="fa-solid fa-arrow-up"></i></button>
+                        <span class="fw-bold fs-5 text-dark vote-count">1,402</span>
+                        <button class="vote-btn down fs-4" style="background: none; border: none; color: var(--text-secondary);"><i class="fa-solid fa-arrow-down"></i></button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        $(document).ready(function() {
+            
+            function revealElements() {
+                var windowHeight = $(window).height();
+                var elementTop, elementVisible = 50;
+                
+                $('.reveal').each(function() {
+                    elementTop = $(this).offset().top;
+                    if (elementTop < $(window).scrollTop() + windowHeight - elementVisible) {
+                        $(this).addClass('active');
+                    }
+                });
+            }
+            
+            $(window).on('scroll', revealElements);
+            revealElements();
+
+            $('.vote-btn').on('click', function() {
+                let $btn = $(this);
+                let $parent = $btn.closest('.d-flex');
+                
+                if ($btn.hasClass('active')) {
+                    $btn.removeClass('active');
+                    $btn.css('color', 'var(--text-secondary)');
+                } else {
+                    $parent.find('.vote-btn').removeClass('active');
+                    $btn.addClass('active');
+                    if ($btn.hasClass('up')) $btn.css('color', 'var(--text-primary)');
+                }
+            });
+
+        });
+    </script>
+</body>
+</html>

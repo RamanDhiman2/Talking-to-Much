@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | Talking To Much</title>
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Premium Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="profile-page">
+
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="../../index.html">TALKING TO MUCH.</a>
+            <button class="navbar-toggler navbar-light border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav mx-auto gap-4">
+                    <li class="nav-item"><a class="nav-link" href="../../index.html">Feed</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../../explore.html">Explore</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../../live-room.html">Live</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-4 ms-lg-auto mt-3 mt-lg-0">
+                    <a href="../../upload.html" class="btn-premium text-decoration-none">Create Thread</a>
+                    <a href="../../notifications.html" class="text-secondary text-decoration-none position-relative">
+                        <i class="fa-solid fa-bell fs-5"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle p-1 bg-dark border border-light rounded-circle" style="display: none;"></span>
+                    </a>
+                    <a href="../../profile.html" class="active text-decoration-none">
+                        <i class="fa-solid fa-user fs-5"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="page-wrapper container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                
+                <div class="d-flex flex-column flex-md-row align-items-center gap-4 mb-5">
+                    <img src="https://ui-avatars.com/api/?name=Raman+Dev&background=random&size=256" alt="Profile" class="profile-avatar">
+                    <div class="text-center text-md-start w-100">
+                        <div class="d-flex flex-column flex-md-row justify-content-between align-items-center mb-2">
+                            <h2 class="fw-bold m-0 text-dark">Raman</h2>
+                            <a href="../../settings.html" class="btn btn-outline-dark btn-sm px-4 mt-3 mt-md-0 rounded-0 text-decoration-none">Edit Profile</a>
+                        </div>
+                        <p class="text-secondary mb-3">@raman_dev • Full Stack Dev & Pro Editor</p>
+                        <p class="small text-dark max-w-75">Building Zyroid Mobiles. Logic > Emotions. I only debate with strict facts and PDF proofs.</p>
+                        
+                        <div class="d-flex mt-4 border-top border-bottom border-light-subtle py-3 justify-content-center justify-content-md-start">
+                            <div class="stat-box ps-0">
+                                <div class="stat-value">14.2k</div>
+                                <div class="stat-label">Followers</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-value text-white">128</div>
+                                <div class="stat-label">Debates Won</div>
+                            </div>
+                            <div class="stat-box pe-0">
+                                <div class="stat-value">98%</div>
+                                <div class="stat-label">Fact Score</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <ul class="nav nav-pills custom-tabs justify-content-center justify-content-md-start" id="profileTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#threads">Threads</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" data-bs-toggle="pill" data-bs-target="#visuals">Visuals</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" data-bs-toggle="pill" data-bs-target="#vault">Proof Vault</button>
+                    </li>
+                </ul>
+
+                <div class="tab-content" id="profileTabsContent">
+                    
+                    <div class="tab-pane fade show active" id="threads">
+                        <div class="debate-card">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="badge border border-secondary text-secondary rounded-0">Technology</span>
+                                <span class="text-secondary small">2 days ago</span>
+                            </div>
+                            <h5 class="text-dark mb-2"><a href="../../debate.html" class="text-dark text-decoration-none">React vs Vanilla JS for heavy dashboard rendering.</a></h5>
+                            <p class="text-secondary small mb-3">Attached a CSV profiling benchmark of 10,000 DOM nodes.</p>
+                            <div class="d-flex gap-3 text-secondary small">
+                                <span><i class="fa-solid fa-arrow-up text-dark"></i> 840 Votes</span>
+                            </div>
+                        </div>
+                        
+                        <div class="debate-card">
+                            <div class="d-flex justify-content-between mb-2">
+                                <span class="badge border border-secondary text-secondary rounded-0">Gaming</span>
+                                <span class="text-secondary small">1 week ago</span>
+                            </div>
+                            <h5 class="text-dark mb-2">Minecraft's algorithm for terrain generation is flawed.</h5>
+                            <p class="text-secondary small mb-3">Here is the decompiled source code breakdown.</p>
+                            <div class="d-flex gap-3 text-secondary small">
+                                <span><i class="fa-solid fa-arrow-up text-dark"></i> 1.2k Votes</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="visuals">
+                        <div class="row g-3">
+                            <div class="col-6 col-md-4">
+                                <div class="reel-thumb" style="background-image: url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=400&auto=format&fit=crop');">
+                                    <div class="position-absolute bottom-0 start-0 w-100 p-2" style="background: linear-gradient(to top, #000, transparent);">
+                                        <span class="text-white small fw-bold"><i class="fa-solid fa-play"></i> 12.4k</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-4">
+                                <div class="reel-thumb" style="background-image: url('https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?q=80&w=400&auto=format&fit=crop');">
+                                    <div class="position-absolute bottom-0 start-0 w-100 p-2" style="background: linear-gradient(to top, #000, transparent);">
+                                        <span class="text-white small fw-bold"><i class="fa-solid fa-play"></i> 8.1k</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane fade" id="vault">
+                        <p class="text-secondary mb-4">Your uploaded documents and research papers.</p>
+                        
+                        <a href="../../viewer.html" class="vault-item text-decoration-none">
+                            <i class="fa-solid fa-file-csv vault-icon"></i>
+                            <div class="flex-grow-1">
+                                <h6 class="text-dark mb-1 m-0">DOM_Rendering_Benchmarks.csv</h6>
+                                <span class="text-secondary small">Used in 1 debate • 1.2 MB</span>
+                            </div>
+                            <button class="btn btn-sm btn-outline-dark rounded-0">Download</button>
+                        </a>
+
+                        <a href="../../viewer.html" class="vault-item text-decoration-none">
+                            <i class="fa-solid fa-file-pdf vault-icon"></i>
+                            <div class="flex-grow-1">
+                                <h6 class="text-dark mb-1 m-0">Stanford_AI_Scaling_Laws_2026.pdf</h6>
+                                <span class="text-secondary small">Used in 3 debates • 4.5 MB</span>
+                            </div>
+                            <button class="btn btn-sm btn-outline-dark rounded-0">Download</button>
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
